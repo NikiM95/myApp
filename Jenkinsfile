@@ -12,6 +12,7 @@ pipeline {
             steps {
                 bat 'echo Running Jenkins pipeline from Jenkinsfile on Windows'
                 bat 'dir'
+                bat 'type program001.txt'
             }
         }
     }
